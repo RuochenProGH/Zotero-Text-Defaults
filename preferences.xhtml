@@ -1,0 +1,30 @@
+<vbox xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+      xmlns:html="http://www.w3.org/1999/xhtml">
+  <groupbox>
+    <label><html:h2>PDF text annotations</html:h2></label>
+    <html:p>Choose the default size for text placed directly on PDF pages with Add Text.</html:p>
+    <hbox align="center">
+      <html:label for="pdf-text-defaults-size">Default font size: </html:label>
+      <html:select id="pdf-text-defaults-size"
+                   preference="extensions.zotero.pdfTextSize.defaultSize"
+                   aria-describedby="pdf-text-defaults-help">
+        <html:option value="6">6</html:option>
+        <html:option value="8">8</html:option>
+        <html:option value="10">10 (initial default)</html:option>
+        <html:option value="12">12</html:option>
+        <html:option value="14">14</html:option>
+        <html:option value="18">18</html:option>
+        <html:option value="24">24</html:option>
+        <html:option value="36">36</html:option>
+        <html:option value="48">48</html:option>
+        <html:option value="64">64</html:option>
+        <html:option value="72">72</html:option>
+        <html:option value="96">96</html:option>
+        <html:option value="144">144</html:option>
+        <html:option value="192">192</html:option>
+      </html:select>
+    </hbox>
+    <html:p id="pdf-text-defaults-help">Changes save automatically and apply to new text annotations in open and newly opened PDFs. Your choice is remembered after restarting Zotero.</html:p>
+    <html:p>Existing annotations keep their sizes. You can still adjust the text size manually in each PDF.</html:p>
+  </groupbox>
+</vbox>

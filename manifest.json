@@ -1,0 +1,13 @@
+{
+  "manifest_version": 2,
+  "name": "PDF Text Defaults",
+  "version": "1.1.0",
+  "description": "Choose a persistent default size for PDF Add Text annotations in Zotero Settings.",
+  "applications": {
+    "zotero": {
+      "id": "pdf-text-size-10@local.invalid",
+      "strict_min_version": "10.0.8",
+      "strict_max_version": "10.0.*"
+    }
+  }
+}
