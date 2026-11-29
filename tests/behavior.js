@@ -193,7 +193,7 @@ async function runChecks(source) {
   });
   await check("Settings pane appears and late registration is removed after disable", async () => {
     const h = host(); h.startup({ id: "test" }); await tick();
-    assert(h.panes.get("pdf-text-defaults-preferences").label === "PDF Text Defaults", "Settings label");
+    assert(h.panes.get("pdf-text-defaults-preferences").label === "Zotero Text Defaults", "Settings label");
     h.shutdown(); assert(!h.panes.size, "Settings pane not removed");
     let ready; const pending = host([], new Map(), new Promise(resolve => { ready = resolve; }));
     pending.startup({ id: "test" }); pending.shutdown(); ready(); await tick();

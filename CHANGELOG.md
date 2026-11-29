@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.1
+
+- Fix installation in Zotero's Plugins window by adding the required
+  `applications.zotero.update_url` manifest field.
+- Publish update metadata with the XPI checksum and compatibility range.
+- Rename the plugin to **Zotero Text Defaults** and the repository to
+  **Zotero-Text-Defaults**, preserving the extension ID and saved preference.
+- Add packaging regression checks for required manifest fields and update data.
+- Verify installation, Settings, PDF annotation creation, and restart persistence
+  in an isolated Zotero 10.0.8 instance.
+
 ## 1.1.0
 
 - Add a saved default font-size control under Settings > PDF Text Defaults.

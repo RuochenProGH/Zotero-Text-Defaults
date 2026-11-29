@@ -43,7 +43,7 @@ async function initializeReader(reader, current, force = false) {
     const tool = internal?._tools?.text;
     if (!tool || !Number.isFinite(tool.size) || !internal._state
         || typeof internal._updateState !== "function") {
-      throw new Error("PDF Text Defaults: unsupported Zotero reader internals");
+      throw new Error("Zotero Text Defaults: unsupported Zotero reader internals");
     }
     if (!record || record.internal !== internal) {
       record = { internal, previousSize: tool.size };
@@ -91,7 +91,7 @@ function startup({ id }) {
   void Zotero.PreferencePanes.register({
     pluginID: id,
     id: "pdf-text-defaults-preferences",
-    label: "PDF Text Defaults",
+    label: "Zotero Text Defaults",
     src: "preferences.xhtml",
     image: "chrome://zotero/skin/20/universal/cog.svg"
   }).then(paneID => {

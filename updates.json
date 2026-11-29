@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "pdf-text-size-10@local.invalid": {
+      "updates": [
+        {
+          "version": "1.1.1",
+          "update_link": "https://github.com/RuochenProGH/Zotero-Text-Defaults/releases/download/v1.1.1/zotero-text-defaults-1.1.1.xpi",
+          "update_hash": "sha256:d088f6e07ec45d8d4eb7d1908c66651fd97c19faa329314c408285c935b9eb6d",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "10.0.8",
+              "strict_max_version": "10.0.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
